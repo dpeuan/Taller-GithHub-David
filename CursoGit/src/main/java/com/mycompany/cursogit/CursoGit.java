@@ -12,6 +12,6 @@ public class CursoGit {
 
     public static void main(String[] args) {
         System.out.println("Hello World!");
-        System.out.println("Hecho por David Perez");
+        System.out.println("Hecho por en el taller del git");
     }
 }
